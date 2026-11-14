@@ -1,0 +1,17 @@
+== per-N refit of E (fit on that N's train half, reported on that N's fresh half)
+N=1 mdl=0 {"mode": "pct", "wf": 0.15, "ws2": 0.05, "ws1": 0.0, "p": 0.7, "wr": 1.0, "wmin": 0} fresh regret naive=0.327 gain-vs-current=+0.642+-0.060
+N=1 mdl=1 {"mode": "pct", "wf": 0.15, "ws2": 0.05, "ws1": 0.0, "p": 0.7, "wr": 1.0, "wmin": 0} fresh regret naive=0.487 gain-vs-current=+0.969+-0.075
+N=2 mdl=0 {"mode": "pct", "wf": 0.15, "ws2": 0.15000000000000002, "ws1": 0.05, "p": 1.0, "wr": 1.0, "wmin": 0} fresh regret naive=0.339 gain-vs-current=+0.244+-0.043
+N=2 mdl=1 {"mode": "pct", "wf": 0.15, "ws2": 0.15000000000000002, "ws1": 0.05, "p": 1.0, "wr": 1.0, "wmin": 0} fresh regret naive=0.458 gain-vs-current=+0.423+-0.055
+N=4 mdl=0 {"mode": "pct", "wf": 0.2, "ws2": 0.15000000000000002, "ws1": 0.05, "p": 2.0, "wr": 0.5, "wmin": 0} fresh regret naive=0.320 gain-vs-current=+0.300+-0.046
+N=4 mdl=1 {"mode": "pct", "wf": 0.2, "ws2": 0.15000000000000002, "ws1": 0.05, "p": 2.0, "wr": 0.5, "wmin": 0} fresh regret naive=0.411 gain-vs-current=+0.260+-0.050
+patch vs analysed rule E (rounded table): differing choices = 0 of 15000
+== FRESH results for the exact patch code
+mdl=0 N=1 n=3000 patch agree=0.887 regret naive=0.357+-0.027 split=0.336 gain-vs-current=+0.612+-0.058
+mdl=0 N=2 n=3000 patch agree=0.863 regret naive=0.385+-0.029 split=0.359 gain-vs-current=+0.199+-0.045
+mdl=0 N=4 n=1500 patch agree=0.800 regret naive=0.662+-0.057 split=0.628 gain-vs-current=-0.042+-0.058
+mdl=1 N=1 n=3000 patch agree=0.872 regret naive=0.576+-0.040 split=0.560 gain-vs-current=+0.880+-0.073
+mdl=1 N=2 n=3000 patch agree=0.879 regret naive=0.370+-0.029 split=0.347 gain-vs-current=+0.510+-0.057
+mdl=1 N=4 n=1500 patch agree=0.848 regret naive=0.472+-0.045 split=0.435 gain-vs-current=+0.199+-0.061
+timing current: whole discard decision (6 _keep_value calls) mean 31.3 us, slowest single decision 131.5 us; per _keep_value call 5.21 us
+timing patch: whole discard decision (6 _keep_value calls) mean 22.8 us, slowest single decision 141.2 us; per _keep_value call 3.80 us

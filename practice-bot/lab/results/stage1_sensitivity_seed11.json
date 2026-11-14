@@ -1,0 +1,779 @@
+{
+ "tables": 1000,
+ "seed": 11,
+ "baseline": {
+  "push_fold_bb": 10,
+  "shove_max": 0.55,
+  "fold_to_shove": 0.8,
+  "called_discount": 0.1,
+  "call_discount": 0.08,
+  "icm_margin": 0.2,
+  "open_base": 0.1,
+  "open_late": 0.2,
+  "open_size_bb": 2.5,
+  "threebet": 0.03,
+  "flat_call": 0.1,
+  "flat_max_stack": 0.1,
+  "bet_pot": 0.66,
+  "medium_call_pot": 0.34,
+  "stab_pot": 0.0
+ },
+ "fields": {
+  "F_early": {
+   "rows": [
+    {
+     "variant": "baseline",
+     "mean": 16.63,
+     "se": 0.6451040685496096,
+     "sd": 20.39998184458161
+    },
+    {
+     "variant": "push_fold_bb=8",
+     "param": "push_fold_bb",
+     "value": 8,
+     "mean": 16.24,
+     "diff": -0.39,
+     "diff_se": 0.36425345651150737
+    },
+    {
+     "variant": "push_fold_bb=14",
+     "param": "push_fold_bb",
+     "value": 14,
+     "mean": 16.51,
+     "diff": -0.12,
+     "diff_se": 0.45408346346436335
+    },
+    {
+     "variant": "shove_max=0.35",
+     "param": "shove_max",
+     "value": 0.35,
+     "mean": 15.35,
+     "diff": -1.28,
+     "diff_se": 0.3514044465926478
+    },
+    {
+     "variant": "shove_max=0.8",
+     "param": "shove_max",
+     "value": 0.8,
+     "mean": 17.47,
+     "diff": 0.84,
+     "diff_se": 0.3467197926490707
+    },
+    {
+     "variant": "fold_to_shove=0.65",
+     "param": "fold_to_shove",
+     "value": 0.65,
+     "mean": 15.46,
+     "diff": -1.17,
+     "diff_se": 0.39659600147806384
+    },
+    {
+     "variant": "fold_to_shove=0.9",
+     "param": "fold_to_shove",
+     "value": 0.9,
+     "mean": 16.9,
+     "diff": 0.27,
+     "diff_se": 0.3781138321591397
+    },
+    {
+     "variant": "called_discount=0.04",
+     "param": "called_discount",
+     "value": 0.04,
+     "mean": 17.06,
+     "diff": 0.43,
+     "diff_se": 0.31814511832859593
+    },
+    {
+     "variant": "called_discount=0.18",
+     "param": "called_discount",
+     "value": 0.18,
+     "mean": 16.02,
+     "diff": -0.61,
+     "diff_se": 0.3620206609559169
+    },
+    {
+     "variant": "call_discount=0.02",
+     "param": "call_discount",
+     "value": 0.02,
+     "mean": 15.8,
+     "diff": -0.83,
+     "diff_se": 0.5399098096928806
+    },
+    {
+     "variant": "call_discount=0.16",
+     "param": "call_discount",
+     "value": 0.16,
+     "mean": 18.27,
+     "diff": 1.64,
+     "diff_se": 0.5353475478574615
+    },
+    {
+     "variant": "icm_margin=0.0",
+     "param": "icm_margin",
+     "value": 0.0,
+     "mean": 16.48,
+     "diff": -0.15,
+     "diff_se": 0.324318797917547
+    },
+    {
+     "variant": "icm_margin=0.6",
+     "param": "icm_margin",
+     "value": 0.6,
+     "mean": 16.25,
+     "diff": -0.38,
+     "diff_se": 0.4368597560389907
+    },
+    {
+     "variant": "open_base=0.06",
+     "param": "open_base",
+     "value": 0.06,
+     "mean": 16.05,
+     "diff": -0.58,
+     "diff_se": 0.4987106498886026
+    },
+    {
+     "variant": "open_base=0.16",
+     "param": "open_base",
+     "value": 0.16,
+     "mean": 16.75,
+     "diff": 0.12,
+     "diff_se": 0.5575809326873512
+    },
+    {
+     "variant": "open_late=0.1",
+     "param": "open_late",
+     "value": 0.1,
+     "mean": 15.62,
+     "diff": -1.01,
+     "diff_se": 0.4428046702282802
+    },
+    {
+     "variant": "open_late=0.35",
+     "param": "open_late",
+     "value": 0.35,
+     "mean": 17.12,
+     "diff": 0.49,
+     "diff_se": 0.49669568812967024
+    },
+    {
+     "variant": "open_size_bb=2.0",
+     "param": "open_size_bb",
+     "value": 2.0,
+     "mean": 16.98,
+     "diff": 0.35,
+     "diff_se": 0.4151503942547205
+    },
+    {
+     "variant": "open_size_bb=3.0",
+     "param": "open_size_bb",
+     "value": 3.0,
+     "mean": 15.69,
+     "diff": -0.94,
+     "diff_se": 0.422012434052001
+    },
+    {
+     "variant": "threebet=0.015",
+     "param": "threebet",
+     "value": 0.015,
+     "mean": 15.99,
+     "diff": -0.64,
+     "diff_se": 0.3645865100676701
+    },
+    {
+     "variant": "threebet=0.06",
+     "param": "threebet",
+     "value": 0.06,
+     "mean": 15.99,
+     "diff": -0.64,
+     "diff_se": 0.5763007222991505
+    },
+    {
+     "variant": "flat_call=0.05",
+     "param": "flat_call",
+     "value": 0.05,
+     "mean": 16.79,
+     "diff": 0.16,
+     "diff_se": 0.4465129043754209
+    },
+    {
+     "variant": "flat_call=0.18",
+     "param": "flat_call",
+     "value": 0.18,
+     "mean": 15.86,
+     "diff": -0.77,
+     "diff_se": 0.4987543040975745
+    },
+    {
+     "variant": "flat_max_stack=0.05",
+     "param": "flat_max_stack",
+     "value": 0.05,
+     "mean": 16.79,
+     "diff": 0.16,
+     "diff_se": 0.39538681152857225
+    },
+    {
+     "variant": "flat_max_stack=0.2",
+     "param": "flat_max_stack",
+     "value": 0.2,
+     "mean": 15.65,
+     "diff": -0.98,
+     "diff_se": 0.3947092542560858
+    },
+    {
+     "variant": "bet_pot=0.5",
+     "param": "bet_pot",
+     "value": 0.5,
+     "mean": 16.66,
+     "diff": 0.03,
+     "diff_se": 0.2283664845183094
+    },
+    {
+     "variant": "bet_pot=1.0",
+     "param": "bet_pot",
+     "value": 1.0,
+     "mean": 16.34,
+     "diff": -0.29,
+     "diff_se": 0.23295958913547685
+    },
+    {
+     "variant": "medium_call_pot=0.2",
+     "param": "medium_call_pot",
+     "value": 0.2,
+     "mean": 16.6,
+     "diff": -0.03,
+     "diff_se": 0.28421801469977215
+    },
+    {
+     "variant": "medium_call_pot=0.6",
+     "param": "medium_call_pot",
+     "value": 0.6,
+     "mean": 15.99,
+     "diff": -0.64,
+     "diff_se": 0.5233204221738956
+    },
+    {
+     "variant": "stab_pot=0.33",
+     "param": "stab_pot",
+     "value": 0.33,
+     "mean": 16.65,
+     "diff": 0.02,
+     "diff_se": 0.5074022635513731
+    },
+    {
+     "variant": "stab_pot=0.66",
+     "param": "stab_pot",
+     "value": 0.66,
+     "mean": 15.89,
+     "diff": -0.74,
+     "diff_se": 0.4993012133989879
+    }
+   ],
+   "tables_per_second": 246.97290459854705,
+   "fails": 0
+  },
+  "F_late": {
+   "rows": [
+    {
+     "variant": "baseline",
+     "mean": 13.92,
+     "se": 0.575295197758998,
+     "sd": 18.19243151875429
+    },
+    {
+     "variant": "push_fold_bb=8",
+     "param": "push_fold_bb",
+     "value": 8,
+     "mean": 13.88,
+     "diff": -0.04,
+     "diff_se": 0.2854468074438386
+    },
+    {
+     "variant": "push_fold_bb=14",
+     "param": "push_fold_bb",
+     "value": 14,
+     "mean": 14.6,
+     "diff": 0.68,
+     "diff_se": 0.3642393035770169
+    },
+    {
+     "variant": "shove_max=0.35",
+     "param": "shove_max",
+     "value": 0.35,
+     "mean": 13.57,
+     "diff": -0.35,
+     "diff_se": 0.26916528370120457
+    },
+    {
+     "variant": "shove_max=0.8",
+     "param": "shove_max",
+     "value": 0.8,
+     "mean": 15.04,
+     "diff": 1.12,
+     "diff_se": 0.2588679443511935
+    },
+    {
+     "variant": "fold_to_shove=0.65",
+     "param": "fold_to_shove",
+     "value": 0.65,
+     "mean": 13.84,
+     "diff": -0.08,
+     "diff_se": 0.2654506810389909
+    },
+    {
+     "variant": "fold_to_shove=0.9",
+     "param": "fold_to_shove",
+     "value": 0.9,
+     "mean": 14.58,
+     "diff": 0.66,
+     "diff_se": 0.28503621812963637
+    },
+    {
+     "variant": "called_discount=0.04",
+     "param": "called_discount",
+     "value": 0.04,
+     "mean": 14.38,
+     "diff": 0.46,
+     "diff_se": 0.24299680542642416
+    },
+    {
+     "variant": "called_discount=0.18",
+     "param": "called_discount",
+     "value": 0.18,
+     "mean": 13.86,
+     "diff": -0.06,
+     "diff_se": 0.2601231709480416
+    },
+    {
+     "variant": "call_discount=0.02",
+     "param": "call_discount",
+     "value": 0.02,
+     "mean": 13.18,
+     "diff": -0.74,
+     "diff_se": 0.46655125127907443
+    },
+    {
+     "variant": "call_discount=0.16",
+     "param": "call_discount",
+     "value": 0.16,
+     "mean": 14.78,
+     "diff": 0.86,
+     "diff_se": 0.5152920782681663
+    },
+    {
+     "variant": "icm_margin=0.0",
+     "param": "icm_margin",
+     "value": 0.0,
+     "mean": 14.1,
+     "diff": 0.18,
+     "diff_se": 0.26802880337650176
+    },
+    {
+     "variant": "icm_margin=0.6",
+     "param": "icm_margin",
+     "value": 0.6,
+     "mean": 14.53,
+     "diff": 0.61,
+     "diff_se": 0.3669639799252272
+    },
+    {
+     "variant": "open_base=0.06",
+     "param": "open_base",
+     "value": 0.06,
+     "mean": 13.63,
+     "diff": -0.29,
+     "diff_se": 0.4472313896809077
+    },
+    {
+     "variant": "open_base=0.16",
+     "param": "open_base",
+     "value": 0.16,
+     "mean": 14.49,
+     "diff": 0.57,
+     "diff_se": 0.42279292077074077
+    },
+    {
+     "variant": "open_late=0.1",
+     "param": "open_late",
+     "value": 0.1,
+     "mean": 13.73,
+     "diff": -0.19,
+     "diff_se": 0.4345719189648046
+    },
+    {
+     "variant": "open_late=0.35",
+     "param": "open_late",
+     "value": 0.35,
+     "mean": 15.11,
+     "diff": 1.19,
+     "diff_se": 0.4205481669925108
+    },
+    {
+     "variant": "open_size_bb=2.0",
+     "param": "open_size_bb",
+     "value": 2.0,
+     "mean": 14.49,
+     "diff": 0.57,
+     "diff_se": 0.3713664134153936
+    },
+    {
+     "variant": "open_size_bb=3.0",
+     "param": "open_size_bb",
+     "value": 3.0,
+     "mean": 13.29,
+     "diff": -0.63,
+     "diff_se": 0.3550058156271938
+    },
+    {
+     "variant": "threebet=0.015",
+     "param": "threebet",
+     "value": 0.015,
+     "mean": 13.86,
+     "diff": -0.06,
+     "diff_se": 0.3345269918979757
+    },
+    {
+     "variant": "threebet=0.06",
+     "param": "threebet",
+     "value": 0.06,
+     "mean": 13.95,
+     "diff": 0.03,
+     "diff_se": 0.5086824725286472
+    },
+    {
+     "variant": "flat_call=0.05",
+     "param": "flat_call",
+     "value": 0.05,
+     "mean": 14.27,
+     "diff": 0.35,
+     "diff_se": 0.3933601812998263
+    },
+    {
+     "variant": "flat_call=0.18",
+     "param": "flat_call",
+     "value": 0.18,
+     "mean": 13.29,
+     "diff": -0.63,
+     "diff_se": 0.47447679419359196
+    },
+    {
+     "variant": "flat_max_stack=0.05",
+     "param": "flat_max_stack",
+     "value": 0.05,
+     "mean": 14.13,
+     "diff": 0.21,
+     "diff_se": 0.3624738435905235
+    },
+    {
+     "variant": "flat_max_stack=0.2",
+     "param": "flat_max_stack",
+     "value": 0.2,
+     "mean": 13.64,
+     "diff": -0.28,
+     "diff_se": 0.3231501601825783
+    },
+    {
+     "variant": "bet_pot=0.5",
+     "param": "bet_pot",
+     "value": 0.5,
+     "mean": 14.23,
+     "diff": 0.31,
+     "diff_se": 0.27655086400223083
+    },
+    {
+     "variant": "bet_pot=1.0",
+     "param": "bet_pot",
+     "value": 1.0,
+     "mean": 14.05,
+     "diff": 0.13,
+     "diff_se": 0.2456490249185684
+    },
+    {
+     "variant": "medium_call_pot=0.2",
+     "param": "medium_call_pot",
+     "value": 0.2,
+     "mean": 14.18,
+     "diff": 0.26,
+     "diff_se": 0.24898673537840205
+    },
+    {
+     "variant": "medium_call_pot=0.6",
+     "param": "medium_call_pot",
+     "value": 0.6,
+     "mean": 13.0,
+     "diff": -0.92,
+     "diff_se": 0.4896870361704437
+    },
+    {
+     "variant": "stab_pot=0.33",
+     "param": "stab_pot",
+     "value": 0.33,
+     "mean": 14.9,
+     "diff": 0.98,
+     "diff_se": 0.449490424415962
+    },
+    {
+     "variant": "stab_pot=0.66",
+     "param": "stab_pot",
+     "value": 0.66,
+     "mean": 15.01,
+     "diff": 1.09,
+     "diff_se": 0.4592633480072439
+    }
+   ],
+   "tables_per_second": 316.3478353577691,
+   "fails": 0
+  },
+  "F_mid": {
+   "rows": [
+    {
+     "variant": "baseline",
+     "mean": 15.2,
+     "se": 0.6144408332276896,
+     "sd": 19.43032520411168
+    },
+    {
+     "variant": "push_fold_bb=8",
+     "param": "push_fold_bb",
+     "value": 8,
+     "mean": 14.53,
+     "diff": -0.67,
+     "diff_se": 0.3529527952512569
+    },
+    {
+     "variant": "push_fold_bb=14",
+     "param": "push_fold_bb",
+     "value": 14,
+     "mean": 15.57,
+     "diff": 0.37,
+     "diff_se": 0.43744080108564914
+    },
+    {
+     "variant": "shove_max=0.35",
+     "param": "shove_max",
+     "value": 0.35,
+     "mean": 13.66,
+     "diff": -1.54,
+     "diff_se": 0.3145271487921628
+    },
+    {
+     "variant": "shove_max=0.8",
+     "param": "shove_max",
+     "value": 0.8,
+     "mean": 15.96,
+     "diff": 0.76,
+     "diff_se": 0.31356135080829195
+    },
+    {
+     "variant": "fold_to_shove=0.65",
+     "param": "fold_to_shove",
+     "value": 0.65,
+     "mean": 14.37,
+     "diff": -0.83,
+     "diff_se": 0.29512403866543674
+    },
+    {
+     "variant": "fold_to_shove=0.9",
+     "param": "fold_to_shove",
+     "value": 0.9,
+     "mean": 15.32,
+     "diff": 0.12,
+     "diff_se": 0.3360037179831475
+    },
+    {
+     "variant": "called_discount=0.04",
+     "param": "called_discount",
+     "value": 0.04,
+     "mean": 15.49,
+     "diff": 0.29,
+     "diff_se": 0.28757364030557214
+    },
+    {
+     "variant": "called_discount=0.18",
+     "param": "called_discount",
+     "value": 0.18,
+     "mean": 14.58,
+     "diff": -0.62,
+     "diff_se": 0.3087246522565228
+    },
+    {
+     "variant": "call_discount=0.02",
+     "param": "call_discount",
+     "value": 0.02,
+     "mean": 13.6,
+     "diff": -1.6,
+     "diff_se": 0.5160487441185244
+    },
+    {
+     "variant": "call_discount=0.16",
+     "param": "call_discount",
+     "value": 0.16,
+     "mean": 16.57,
+     "diff": 1.37,
+     "diff_se": 0.5070307487521641
+    },
+    {
+     "variant": "icm_margin=0.0",
+     "param": "icm_margin",
+     "value": 0.0,
+     "mean": 15.3,
+     "diff": 0.1,
+     "diff_se": 0.30738328595498565
+    },
+    {
+     "variant": "icm_margin=0.6",
+     "param": "icm_margin",
+     "value": 0.6,
+     "mean": 14.98,
+     "diff": -0.22,
+     "diff_se": 0.38768789238497237
+    },
+    {
+     "variant": "open_base=0.06",
+     "param": "open_base",
+     "value": 0.06,
+     "mean": 14.82,
+     "diff": -0.38,
+     "diff_se": 0.46612538321021835
+    },
+    {
+     "variant": "open_base=0.16",
+     "param": "open_base",
+     "value": 0.16,
+     "mean": 15.73,
+     "diff": 0.53,
+     "diff_se": 0.5127201790274906
+    },
+    {
+     "variant": "open_late=0.1",
+     "param": "open_late",
+     "value": 0.1,
+     "mean": 13.99,
+     "diff": -1.21,
+     "diff_se": 0.4501539053907436
+    },
+    {
+     "variant": "open_late=0.35",
+     "param": "open_late",
+     "value": 0.35,
+     "mean": 16.02,
+     "diff": 0.82,
+     "diff_se": 0.4732351968646791
+    },
+    {
+     "variant": "open_size_bb=2.0",
+     "param": "open_size_bb",
+     "value": 2.0,
+     "mean": 15.71,
+     "diff": 0.51,
+     "diff_se": 0.3929303937013454
+    },
+    {
+     "variant": "open_size_bb=3.0",
+     "param": "open_size_bb",
+     "value": 3.0,
+     "mean": 14.73,
+     "diff": -0.47,
+     "diff_se": 0.3789758867299115
+    },
+    {
+     "variant": "threebet=0.015",
+     "param": "threebet",
+     "value": 0.015,
+     "mean": 14.68,
+     "diff": -0.52,
+     "diff_se": 0.3589686037224683
+    },
+    {
+     "variant": "threebet=0.06",
+     "param": "threebet",
+     "value": 0.06,
+     "mean": 14.13,
+     "diff": -1.07,
+     "diff_se": 0.5523225146236211
+    },
+    {
+     "variant": "flat_call=0.05",
+     "param": "flat_call",
+     "value": 0.05,
+     "mean": 15.09,
+     "diff": -0.11,
+     "diff_se": 0.44077452533260375
+    },
+    {
+     "variant": "flat_call=0.18",
+     "param": "flat_call",
+     "value": 0.18,
+     "mean": 14.31,
+     "diff": -0.89,
+     "diff_se": 0.5251511055721807
+    },
+    {
+     "variant": "flat_max_stack=0.05",
+     "param": "flat_max_stack",
+     "value": 0.05,
+     "mean": 14.7,
+     "diff": -0.5,
+     "diff_se": 0.3740185689105421
+    },
+    {
+     "variant": "flat_max_stack=0.2",
+     "param": "flat_max_stack",
+     "value": 0.2,
+     "mean": 15.11,
+     "diff": -0.09,
+     "diff_se": 0.38162486493615366
+    },
+    {
+     "variant": "bet_pot=0.5",
+     "param": "bet_pot",
+     "value": 0.5,
+     "mean": 15.55,
+     "diff": 0.35,
+     "diff_se": 0.24987985100831947
+    },
+    {
+     "variant": "bet_pot=1.0",
+     "param": "bet_pot",
+     "value": 1.0,
+     "mean": 14.72,
+     "diff": -0.48,
+     "diff_se": 0.20545513333039847
+    },
+    {
+     "variant": "medium_call_pot=0.2",
+     "param": "medium_call_pot",
+     "value": 0.2,
+     "mean": 15.06,
+     "diff": -0.14,
+     "diff_se": 0.2205199061967627
+    },
+    {
+     "variant": "medium_call_pot=0.6",
+     "param": "medium_call_pot",
+     "value": 0.6,
+     "mean": 14.34,
+     "diff": -0.86,
+     "diff_se": 0.5031038794458988
+    },
+    {
+     "variant": "stab_pot=0.33",
+     "param": "stab_pot",
+     "value": 0.33,
+     "mean": 14.85,
+     "diff": -0.35,
+     "diff_se": 0.4806334450581945
+    },
+    {
+     "variant": "stab_pot=0.66",
+     "param": "stab_pot",
+     "value": 0.66,
+     "mean": 13.77,
+     "diff": -1.43,
+     "diff_se": 0.5290888725299702
+    }
+   ],
+   "tables_per_second": 294.6859709587439,
+   "fails": 0
+  }
+ }
+}

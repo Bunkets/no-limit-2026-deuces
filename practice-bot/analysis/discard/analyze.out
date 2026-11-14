@@ -1,0 +1,99 @@
+== reference precision (heuristic-opponent model)
+N=1 sits=6000 rms SE of a keep-vs-keep pot-share difference=0.965% of pot; halves agree on best=0.957; top-two gap > 2SE in 0.779
+N=2 sits=6000 rms SE of a keep-vs-keep pot-share difference=0.893% of pot; halves agree on best=0.944; top-two gap > 2SE in 0.771
+N=4 sits=3000 rms SE of a keep-vs-keep pot-share difference=0.944% of pot; halves agree on best=0.927; top-two gap > 2SE in 0.683
+== current rule and baselines, ALL situations (train+fresh)
+opp=heuristic N=1 n=6000 current                              agree=0.832 regret naive=0.968+-0.042 split=0.943+-0.042 when-wrong=5.76
+opp=heuristic N=1 n=6000 discard lowest rank                  agree=0.544 regret naive=5.594+-0.121 split=5.570+-0.121 when-wrong=12.26
+opp=heuristic N=1 n=6000 discard lowest rank (last if tied)   agree=0.529 regret naive=5.624+-0.121 split=5.600+-0.121 when-wrong=11.93
+opp=heuristic N=1 n=6000 discard first card (index 0)         agree=0.335 regret naive=10.409+-0.164 split=10.385+-0.164 when-wrong=15.66
+opp=heuristic N=2 n=6000 current                              agree=0.856 regret naive=0.602+-0.031 split=0.574+-0.031 when-wrong=4.18
+opp=heuristic N=2 n=6000 discard lowest rank                  agree=0.538 regret naive=5.122+-0.118 split=5.095+-0.118 when-wrong=11.08
+opp=heuristic N=2 n=6000 discard lowest rank (last if tied)   agree=0.522 regret naive=5.114+-0.118 split=5.086+-0.118 when-wrong=10.69
+opp=heuristic N=2 n=6000 discard first card (index 0)         agree=0.343 regret naive=9.492+-0.158 split=9.464+-0.158 when-wrong=14.44
+opp=heuristic N=4 n=3000 current                              agree=0.809 regret naive=0.581+-0.037 split=0.545+-0.037 when-wrong=3.04
+opp=heuristic N=4 n=3000 discard lowest rank                  agree=0.528 regret naive=4.631+-0.158 split=4.595+-0.159 when-wrong=9.81
+opp=heuristic N=4 n=3000 discard lowest rank (last if tied)   agree=0.515 regret naive=4.580+-0.158 split=4.543+-0.158 when-wrong=9.44
+opp=heuristic N=4 n=3000 discard first card (index 0)         agree=0.344 regret naive=7.259+-0.191 split=7.222+-0.191 when-wrong=11.07
+opp=random discard N=1 n=6000 current                              agree=0.799 regret naive=1.465+-0.055 split=1.444+-0.055 when-wrong=7.29
+opp=random discard N=1 n=6000 discard lowest rank                  agree=0.560 regret naive=5.675+-0.123 split=5.654+-0.123 when-wrong=12.89
+opp=random discard N=1 n=6000 discard lowest rank (last if tied)   agree=0.546 regret naive=5.703+-0.123 split=5.682+-0.123 when-wrong=12.56
+opp=random discard N=1 n=6000 discard first card (index 0)         agree=0.340 regret naive=10.950+-0.169 split=10.928+-0.169 when-wrong=16.59
+opp=random discard N=2 n=6000 current                              agree=0.842 regret naive=0.898+-0.042 split=0.874+-0.042 when-wrong=5.67
+opp=random discard N=2 n=6000 discard lowest rank                  agree=0.547 regret naive=5.670+-0.125 split=5.645+-0.125 when-wrong=12.51
+opp=random discard N=2 n=6000 discard lowest rank (last if tied)   agree=0.532 regret naive=5.670+-0.126 split=5.645+-0.126 when-wrong=12.11
+opp=random discard N=2 n=6000 discard first card (index 0)         agree=0.339 regret naive=10.934+-0.174 split=10.909+-0.174 when-wrong=16.53
+opp=random discard N=4 n=3000 current                              agree=0.831 regret naive=0.671+-0.044 split=0.630+-0.045 when-wrong=3.98
+opp=random discard N=4 n=3000 discard lowest rank                  agree=0.538 regret naive=5.270+-0.176 split=5.229+-0.177 when-wrong=11.42
+opp=random discard N=4 n=3000 discard lowest rank (last if tied)   agree=0.526 regret naive=5.208+-0.175 split=5.167+-0.176 when-wrong=10.99
+opp=random discard N=4 n=3000 discard first card (index 0)         agree=0.341 regret naive=9.044+-0.222 split=9.003+-0.222 when-wrong=13.72
+== candidates: fitted on train pool (N=1:3000, N=2:3000, N=4:1500), reported on FRESH
+B raw refit 3 weights {"mode": "raw", "wf": 0.12, "ws2": 0.12, "ws1": 0.0}
+C raw + own-straight outs + flush rank {"mode": "raw", "wf": 0.12, "ws2": 0.1, "ws1": 0.0, "wr": 0.75}
+C2 = C + both-board term {"mode": "raw", "wf": 0.12, "ws2": 0.1, "ws1": 0.0, "wr": 0.75}
+D pct table + 3 weights + power {"mode": "pct", "wf": 0.2, "ws2": 0.05, "ws1": 0.0, "p": 1.0}
+E = D + own-straight outs + flush rank + both-board {"mode": "pct", "wf": 0.15000000000000002, "ws2": 0.05, "ws1": 0.0, "p": 1.0, "wr": 1.0, "wmin": 0}
+opp=heuristic N=1 n=3000 A current                                            agree=0.837 regret naive=0.969+-0.060 split=0.948 gain-vs-current fresh=+0.000+-0.000 (train +0.000)
+opp=heuristic N=1 n=3000 B raw refit 3 weights                                agree=0.865 regret naive=0.628+-0.046 split=0.606 gain-vs-current fresh=+0.342+-0.047 (train +0.307)
+opp=heuristic N=1 n=3000 C raw + own-straight outs + flush rank               agree=0.871 regret naive=0.605+-0.046 split=0.583 gain-vs-current fresh=+0.365+-0.046 (train +0.329)
+opp=heuristic N=1 n=3000 C2 = C + both-board term                             agree=0.871 regret naive=0.605+-0.046 split=0.583 gain-vs-current fresh=+0.365+-0.046 (train +0.329)
+opp=heuristic N=1 n=3000 D pct table + 3 weights + power                      agree=0.885 regret naive=0.368+-0.028 split=0.347 gain-vs-current fresh=+0.601+-0.058 (train +0.557)
+opp=heuristic N=1 n=3000 E = D + own-straight outs + flush rank + both-board  agree=0.887 regret naive=0.357+-0.027 split=0.336 gain-vs-current fresh=+0.612+-0.058 (train +0.603)
+opp=heuristic N=2 n=3000 A current                                            agree=0.858 regret naive=0.583+-0.044 split=0.558 gain-vs-current fresh=+0.000+-0.000 (train +0.000)
+opp=heuristic N=2 n=3000 B raw refit 3 weights                                agree=0.848 regret naive=0.557+-0.040 split=0.532 gain-vs-current fresh=+0.026+-0.035 (train +0.139)
+opp=heuristic N=2 n=3000 C raw + own-straight outs + flush rank               agree=0.851 regret naive=0.553+-0.040 split=0.528 gain-vs-current fresh=+0.030+-0.031 (train +0.165)
+opp=heuristic N=2 n=3000 C2 = C + both-board term                             agree=0.851 regret naive=0.553+-0.040 split=0.528 gain-vs-current fresh=+0.030+-0.031 (train +0.165)
+opp=heuristic N=2 n=3000 D pct table + 3 weights + power                      agree=0.862 regret naive=0.395+-0.031 split=0.370 gain-vs-current fresh=+0.188+-0.045 (train +0.288)
+opp=heuristic N=2 n=3000 E = D + own-straight outs + flush rank + both-board  agree=0.864 regret naive=0.384+-0.029 split=0.359 gain-vs-current fresh=+0.199+-0.045 (train +0.290)
+opp=heuristic N=4 n=1500 A current                                            agree=0.807 regret naive=0.620+-0.056 split=0.587 gain-vs-current fresh=+0.000+-0.000 (train +0.000)
+opp=heuristic N=4 n=1500 B raw refit 3 weights                                agree=0.787 regret naive=0.695+-0.056 split=0.661 gain-vs-current fresh=-0.075+-0.038 (train -0.073)
+opp=heuristic N=4 n=1500 C raw + own-straight outs + flush rank               agree=0.797 regret naive=0.637+-0.054 split=0.603 gain-vs-current fresh=-0.017+-0.038 (train -0.063)
+opp=heuristic N=4 n=1500 C2 = C + both-board term                             agree=0.797 regret naive=0.637+-0.054 split=0.603 gain-vs-current fresh=-0.017+-0.038 (train -0.063)
+opp=heuristic N=4 n=1500 D pct table + 3 weights + power                      agree=0.795 regret naive=0.685+-0.056 split=0.652 gain-vs-current fresh=-0.065+-0.055 (train -0.083)
+opp=heuristic N=4 n=1500 E = D + own-straight outs + flush rank + both-board  agree=0.800 regret naive=0.662+-0.057 split=0.628 gain-vs-current fresh=-0.042+-0.058 (train -0.051)
+opp=random discard N=1 n=3000 A current                                            agree=0.804 regret naive=1.455+-0.078 split=1.439 gain-vs-current fresh=+0.000+-0.000 (train +0.000)
+opp=random discard N=1 n=3000 B raw refit 3 weights                                agree=0.849 regret naive=0.889+-0.058 split=0.873 gain-vs-current fresh=+0.566+-0.061 (train +0.532)
+opp=random discard N=1 n=3000 C raw + own-straight outs + flush rank               agree=0.853 regret naive=0.844+-0.056 split=0.828 gain-vs-current fresh=+0.611+-0.062 (train +0.550)
+opp=random discard N=1 n=3000 C2 = C + both-board term                             agree=0.853 regret naive=0.844+-0.056 split=0.828 gain-vs-current fresh=+0.611+-0.062 (train +0.550)
+opp=random discard N=1 n=3000 D pct table + 3 weights + power                      agree=0.867 regret naive=0.607+-0.041 split=0.591 gain-vs-current fresh=+0.848+-0.072 (train +0.794)
+opp=random discard N=1 n=3000 E = D + own-straight outs + flush rank + both-board  agree=0.872 regret naive=0.576+-0.040 split=0.560 gain-vs-current fresh=+0.880+-0.073 (train +0.865)
+opp=random discard N=2 n=3000 A current                                            agree=0.841 regret naive=0.880+-0.058 split=0.857 gain-vs-current fresh=+0.000+-0.000 (train +0.000)
+opp=random discard N=2 n=3000 B raw refit 3 weights                                agree=0.858 regret naive=0.634+-0.046 split=0.611 gain-vs-current fresh=+0.246+-0.047 (train +0.368)
+opp=random discard N=2 n=3000 C raw + own-straight outs + flush rank               agree=0.859 regret naive=0.643+-0.048 split=0.619 gain-vs-current fresh=+0.238+-0.043 (train +0.396)
+opp=random discard N=2 n=3000 C2 = C + both-board term                             agree=0.859 regret naive=0.643+-0.048 split=0.619 gain-vs-current fresh=+0.238+-0.043 (train +0.396)
+opp=random discard N=2 n=3000 D pct table + 3 weights + power                      agree=0.878 regret naive=0.396+-0.031 split=0.373 gain-vs-current fresh=+0.484+-0.057 (train +0.585)
+opp=random discard N=2 n=3000 E = D + own-straight outs + flush rank + both-board  agree=0.879 regret naive=0.372+-0.029 split=0.349 gain-vs-current fresh=+0.508+-0.057 (train +0.585)
+opp=random discard N=4 n=1500 A current                                            agree=0.832 regret naive=0.670+-0.060 split=0.634 gain-vs-current fresh=+0.000+-0.000 (train +0.000)
+opp=random discard N=4 n=1500 B raw refit 3 weights                                agree=0.839 regret naive=0.581+-0.052 split=0.544 gain-vs-current fresh=+0.089+-0.045 (train +0.090)
+opp=random discard N=4 n=1500 C raw + own-straight outs + flush rank               agree=0.844 regret naive=0.531+-0.050 split=0.494 gain-vs-current fresh=+0.140+-0.045 (train +0.068)
+opp=random discard N=4 n=1500 C2 = C + both-board term                             agree=0.844 regret naive=0.531+-0.050 split=0.494 gain-vs-current fresh=+0.140+-0.045 (train +0.068)
+opp=random discard N=4 n=1500 D pct table + 3 weights + power                      agree=0.845 regret naive=0.484+-0.044 split=0.447 gain-vs-current fresh=+0.187+-0.058 (train +0.193)
+opp=random discard N=4 n=1500 E = D + own-straight outs + flush rank + both-board  agree=0.848 regret naive=0.472+-0.045 split=0.435 gain-vs-current fresh=+0.199+-0.061 (train +0.225)
+== error breakdown, current rule (all situations), share of total naive regret
+N=1 situations=6000 total naive regret=0.968% of pot
+   0 near-tie (reference gap < 0.5% of pot)                               count=  143 (2.4% of sits) regret share=0.4% mean=0.16%
+   1 kept made hand, best keep had more draw                              count=  118 (2.0% of sits) regret share=12.1% mean=5.97%
+   2 kept draw(s) over a higher made-type sum                             count=  148 (2.5% of sits) regret share=25.2% mean=9.90%
+   3 same type sum, different draws (draw valuation)                      count=  424 (7.1% of sits) regret share=41.2% mean=5.64%
+   4 same types both boards, same draws: rank/kicker within type          count=   47 (0.8% of sits) regret share=3.1% mean=3.78%
+   5 same type sum, split differently across boards                       count=   42 (0.7% of sits) regret share=6.4% mean=8.83%
+   6 bigger type on one board over strength on the other                  count=   21 (0.3% of sits) regret share=5.1% mean=14.08%
+   7 higher type sum, no more draws for best keep (type scale / rank)     count=   64 (1.1% of sits) regret share=6.5% mean=5.89%
+N=2 situations=6000 total naive regret=0.602% of pot
+   0 near-tie (reference gap < 0.5% of pot)                               count=  185 (3.1% of sits) regret share=0.9% mean=0.17%
+   1 kept made hand, best keep had more draw                              count=  174 (2.9% of sits) regret share=19.5% mean=4.05%
+   2 kept draw(s) over a higher made-type sum                             count=  112 (1.9% of sits) regret share=26.9% mean=8.67%
+   3 same type sum, different draws (draw valuation)                      count=  240 (4.0% of sits) regret share=27.1% mean=4.08%
+   4 same types both boards, same draws: rank/kicker within type          count=   37 (0.6% of sits) regret share=2.6% mean=2.57%
+   5 same type sum, split differently across boards                       count=   36 (0.6% of sits) regret share=7.2% mean=7.26%
+   6 bigger type on one board over strength on the other                  count=   17 (0.3% of sits) regret share=6.2% mean=13.15%
+   7 higher type sum, no more draws for best keep (type scale / rank)     count=   62 (1.0% of sits) regret share=9.5% mean=5.55%
+N=4 situations=3000 total naive regret=0.581% of pot
+   0 near-tie (reference gap < 0.5% of pot)                               count=  127 (4.2% of sits) regret share=1.4% mean=0.19%
+   1 kept made hand, best keep had more draw                              count=  211 (7.0% of sits) regret share=42.2% mean=3.49%
+   2 kept draw(s) over a higher made-type sum                             count=   30 (1.0% of sits) regret share=13.2% mean=7.70%
+   3 same type sum, different draws (draw valuation)                      count=   92 (3.1% of sits) regret share=19.0% mean=3.61%
+   4 same types both boards, same draws: rank/kicker within type          count=   27 (0.9% of sits) regret share=4.6% mean=2.96%
+   5 same type sum, split differently across boards                       count=   19 (0.6% of sits) regret share=8.0% mean=7.33%
+   6 bigger type on one board over strength on the other                  count=    6 (0.2% of sits) regret share=2.3% mean=6.76%
+   7 higher type sum, no more draws for best keep (type scale / rank)     count=   61 (2.0% of sits) regret share=9.3% mean=2.65%

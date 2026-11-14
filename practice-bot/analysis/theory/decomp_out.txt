@@ -1,0 +1,81 @@
+tables 500   mean points 15.020   sd per table 21.34   se 0.954
+CHECK 1  max |final - (e0 + sum of deltas)|, our seat      : 0.000000
+CHECK 2  max |equity_before[k+1] - equity_after[k]|, all seats: 0.000000
+CHECK 3  max |sum of equities - sum of payouts| per hand     : 0.000200
+CHECK 4  max |delta| for our seat in hands after our bust    : 0.000000
+CHECK 5  tables played to one survivor: 500; final equity_after is exactly the payout vector in 494
+
+== by action ==
+cell                                           hands   pts/tbl        se       z  pts/hand
+raised, then folded                             2054    -2.358     0.156   -15.1   -0.5740
+folded (posted blind)                           9944    -2.088     0.165   -12.7   -0.1050
+called, then folded                              403    -0.565     0.057    -9.8   -0.7006
+checked only                                     110    -0.002     0.003    -0.8   -0.0100
+called                                           205    +0.060     0.023    +2.6   +0.1473
+no decision (walk / blind all-in)               3020    +0.756     0.094    +8.0   +0.1251
+all-in                                          1165    +0.769     0.832    +0.9   +0.3300
+raised                                          2432    +1.842     0.225    +8.2   +0.3787
+folded (no blind)                              13266    +4.107     0.175   +23.5   +0.1548
+TOTAL                                                   +2.520   (+ 12.5 start = 15.020)
+
+== by blind level (bb) ==
+cell                                           hands   pts/tbl        se       z  pts/hand
+   20                                           8534    +3.066     0.548    +5.6   +0.1796
+   40                                           6304    -0.402     0.420    -1.0   -0.0319
+   60                                           5197    -0.253     0.342    -0.7   -0.0243
+  100                                           4417    -0.374     0.298    -1.3   -0.0423
+  160                                           3643    +0.164     0.232    +0.7   +0.0225
+  250                                           2675    +0.083     0.103    +0.8   +0.0155
+  400                                           1358    +0.123     0.060    +2.0   +0.0453
+  600                                            408    +0.091     0.026    +3.4   +0.1115
+ 1000                                             61    +0.017     0.007    +2.3   +0.1364
+ 1600                                              2    +0.005     0.005    +1.0   +1.2000
+TOTAL                                                   +2.520   (+ 12.5 start = 15.020)
+
+== by stack depth ==
+cell                                           hands   pts/tbl        se       z  pts/hand
+6-12bb                                          1041    -0.582     0.207    -2.8   -0.2798
+12-25bb                                         2541    -0.415     0.199    -2.1   -0.0817
+25-50bb                                         5804    -0.346     0.332    -1.0   -0.0298
+<6bb                                             423    -0.255     0.142    -1.8   -0.3020
+50bb+                                          22790    +4.119     0.821    +5.0   +0.0904
+TOTAL                                                   +2.520   (+ 12.5 start = 15.020)
+
+== by players left ==
+cell                                           hands   pts/tbl        se       z  pts/hand
+2                                               1558    -0.107     0.073    -1.5   -0.0345
+3                                               1157    +0.062     0.061    +1.0   +0.0269
+4                                               8931    +1.013     0.137    +7.4   +0.0567
+5                                              20423    -1.340     0.837    -1.6   -0.0328
+6                                                 23    +0.136     0.044    +3.1   +2.9654
+7                                                  3    +0.018     0.011    +1.7   +3.0693
+8                                                504    +2.738     0.171   +16.0   +2.7160
+TOTAL                                                   +2.520   (+ 12.5 start = 15.020)
+
+== by action x depth ==
+cell                                           hands   pts/tbl        se       z  pts/hand
+raised, then folded | 50bb+                     1340    -0.950     0.065   -14.5   -0.3546
+raised, then folded | 25-50bb                    421    -0.708     0.066   -10.8   -0.8410
+folded (posted blind) | 25-50bb                 1872    -0.668     0.040   -16.8   -0.1783
+raised, then folded | 12-25bb                    276    -0.656     0.072    -9.1   -1.1880
+folded (posted blind) | 12-25bb                 1010    -0.534     0.056    -9.6   -0.2644
+all-in | 6-12bb                                  151    -0.514     0.202    -2.5   -1.7031
+   ...
+folded (no blind) | 25-50bb                     2207    +0.392     0.033   +11.8   +0.0888
+folded (no blind) | 12-25bb                      978    +0.434     0.048    +9.0   +0.2221
+no decision (walk / blind all-in) | 50bb+       2243    +0.436     0.037   +11.7   +0.0972
+all-in | 50bb+                                   655    +1.019     0.711    +1.4   +0.7775
+raised | 50bb+                                  2190    +1.554     0.206    +7.5   +0.3548
+folded (no blind) | 50bb+                       9493    +2.680     0.078   +34.3   +0.1411
+TOTAL                                                   +2.520   (+ 12.5 start = 15.020)
+
+== share of sum of squared per-hand equity changes (a noise proxy) by action ==
+all-in                                        91.2%   hands 1165
+raised                                         3.5%   hands 2432
+folded (no blind)                              2.4%   hands 13266
+folded (posted blind)                          1.2%   hands 9944
+raised, then folded                            0.8%   hands 2054
+called, then folded                            0.4%   hands 403
+no decision (walk / blind all-in)              0.4%   hands 3020
+called                                         0.1%   hands 205
+checked only                                   0.0%   hands 110

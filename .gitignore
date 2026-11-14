@@ -1,0 +1,8 @@
+.gen-env/
+__pycache__/
+*.pyc
+.DS_Store
+practice-bot/lab/results/*.log
+practice-bot/data/
+uploads/
+practice-bot/tables/*.log

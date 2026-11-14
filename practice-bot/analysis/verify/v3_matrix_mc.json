@@ -1,0 +1,57 @@
+[
+ {
+  "a": "AA/ab",
+  "b": "KK/ab",
+  "matrix": 0.8197,
+  "mc": 0.8206,
+  "se": 0.0007,
+  "diff": -0.0009,
+  "npairs": 36,
+  "pair_counts": 36,
+  "sym_sum": 1.0
+ },
+ {
+  "a": "AK/aa",
+  "b": "QQ/ab",
+  "matrix": 0.4595,
+  "mc": 0.4618,
+  "se": 0.0009,
+  "diff": -0.0023,
+  "npairs": 24,
+  "pair_counts": 24,
+  "sym_sum": 1.0
+ },
+ {
+  "a": "72/ab",
+  "b": "AA/ab",
+  "matrix": 0.1188,
+  "mc": 0.1181,
+  "se": 0.0006,
+  "diff": 0.0007,
+  "npairs": 72,
+  "pair_counts": 72,
+  "sym_sum": 1.0
+ },
+ {
+  "a": "JT/aa",
+  "b": "22/ab",
+  "matrix": 0.5382,
+  "mc": 0.5375,
+  "se": 0.0009,
+  "diff": 0.0007,
+  "npairs": 24,
+  "pair_counts": 24,
+  "sym_sum": 1.0
+ },
+ {
+  "a": "A5/ab",
+  "b": "K9/aa",
+  "matrix": 0.5586,
+  "mc": 0.5575,
+  "se": 0.0009,
+  "diff": 0.0011,
+  "npairs": 48,
+  "pair_counts": 48,
+  "sym_sum": 1.0
+ }
+]
