@@ -5,8 +5,6 @@ Team Deuces' entry in the No Limit 2026 bot-building tournament, Pittsburgh regi
 the working record: the bots, the tools that analysed each round, the simulations, and the
 notes written under the clock.
 
-**Result: 66th of 112 teams** (weighted total 407.6; 5th place had 565.1, 1st had 598.3).
-We scored at about the field median in every round and did not qualify for the finals.
 
 ## The game
 
